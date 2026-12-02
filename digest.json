@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:04:39.328512+00:00",
+  "generated_at": "2026-12-02T08:52:33.318487+00:00",
   "window_days": 7,
   "trade_count": 1,
   "wins": 1,
@@ -20,7 +20,7 @@
       "contracts": 1.0,
       "pnl": 1289.92,
       "notes": null,
-      "journal_notes": null,
+      "journal_notes": "trade went as forecasted. Could have moved trailing stop lower and lower, I was up almost 6k USD at one point.",
       "entry_url": "https://www.tradingview.com/x/YWZ0I7Qn/",
       "exit_url": "https://www.tradingview.com/x/axkLDCEs/"
     }
