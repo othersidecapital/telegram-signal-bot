@@ -1,12 +1,29 @@
 {
-  "generated_at": "2026-12-07T09:17:43.430572+00:00",
+  "generated_at": "2026-12-07T23:01:22.471001+00:00",
   "window_days": 7,
-  "trade_count": 3,
+  "trade_count": 4,
   "wins": 0,
   "losses": 3,
   "win_rate_pct": 0.0,
   "total_pnl": -1977.0,
   "trades": [
+    {
+      "ticker": "AAPL",
+      "position_side": "long",
+      "option_type": "put",
+      "strike_price": 350.0,
+      "expiry_date": "2026-12-31",
+      "entry_date": "2026-12-07 15:33:06.525801+00:00",
+      "exit_date": "2026-12-07 15:33:40.808000+00:00",
+      "entry_stock_price": null,
+      "premium": 8.58,
+      "contracts": 2.0,
+      "pnl": 0.0,
+      "notes": null,
+      "journal_notes": null,
+      "entry_url": null,
+      "exit_url": null
+    },
     {
       "ticker": "QQQ",
       "position_side": "long",
@@ -20,7 +37,7 @@
       "contracts": 2.0,
       "pnl": -294.0,
       "notes": null,
-      "journal_notes": null,
+      "journal_notes": "Entered and exited, this was a mistakenly taken trade.",
       "entry_url": "https://www.tradingview.com/x/vs6Njy5W/",
       "exit_url": "https://www.tradingview.com/x/FTSK06H2/"
     },
@@ -37,7 +54,7 @@
       "contracts": 1.0,
       "pnl": -993.0,
       "notes": null,
-      "journal_notes": null,
+      "journal_notes": "Entered too early, need to wait for structure to play out",
       "entry_url": null,
       "exit_url": "https://www.tradingview.com/x/A7DX6a3j/"
     },
@@ -54,7 +71,7 @@
       "contracts": 10.0,
       "pnl": -690.0,
       "notes": null,
-      "journal_notes": null,
+      "journal_notes": "Entered too early, need to wait for more confirmations.",
       "entry_url": "https://www.tradingview.com/x/k2ShbR1J/",
       "exit_url": "https://www.tradingview.com/x/JNNYrHrI/"
     }
