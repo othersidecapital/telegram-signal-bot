@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T16:06:35.788436+00:00",
+  "generated_at": "2026-12-12T08:10:55.356909+00:00",
   "window_days": 7,
-  "trade_count": 10,
+  "trade_count": 7,
   "wins": 3,
-  "losses": 6,
-  "win_rate_pct": 30.0,
-  "total_pnl": 306.0,
+  "losses": 3,
+  "win_rate_pct": 42.9,
+  "total_pnl": 2283.0,
   "trades": [
     {
       "ticker": "IREN",
@@ -125,57 +125,6 @@
       "journal_notes": null,
       "entry_url": null,
       "exit_url": null
-    },
-    {
-      "ticker": "QQQ",
-      "position_side": "long",
-      "option_type": "call",
-      "strike_price": 658.0,
-      "expiry_date": "2026-12-14",
-      "entry_date": "2026-12-04 16:25:28.887629+00:00",
-      "exit_date": "2026-12-04 18:20:32.469000+00:00",
-      "entry_stock_price": 657.75,
-      "premium": 11.75,
-      "contracts": 2.0,
-      "pnl": -294.0,
-      "notes": null,
-      "journal_notes": "Entered and exited, this was a mistakenly taken trade.",
-      "entry_url": "https://www.tradingview.com/x/vs6Njy5W/",
-      "exit_url": "https://www.tradingview.com/x/FTSK06H2/"
-    },
-    {
-      "ticker": "TSLA",
-      "position_side": "long",
-      "option_type": "call",
-      "strike_price": 430.0,
-      "expiry_date": "2027-03-19",
-      "entry_date": "2026-12-03 16:52:49.808053+00:00",
-      "exit_date": "2026-12-04 16:33:03.458000+00:00",
-      "entry_stock_price": 428.44,
-      "premium": 44.4,
-      "contracts": 1.0,
-      "pnl": -993.0,
-      "notes": null,
-      "journal_notes": "Entered too early, need to wait for structure to play out",
-      "entry_url": null,
-      "exit_url": "https://www.tradingview.com/x/A7DX6a3j/"
-    },
-    {
-      "ticker": "NFLX",
-      "position_side": "long",
-      "option_type": "call",
-      "strike_price": 61.0,
-      "expiry_date": "2026-12-11",
-      "entry_date": "2026-12-01 16:39:01.566127+00:00",
-      "exit_date": "2026-12-04 16:32:13.927000+00:00",
-      "entry_stock_price": 61.44,
-      "premium": 1.8,
-      "contracts": 10.0,
-      "pnl": -690.0,
-      "notes": null,
-      "journal_notes": "Entered too early, need to wait for more confirmations.",
-      "entry_url": "https://www.tradingview.com/x/k2ShbR1J/",
-      "exit_url": "https://www.tradingview.com/x/JNNYrHrI/"
     }
   ]
 }
